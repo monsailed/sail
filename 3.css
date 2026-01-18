@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  font-weight: 1000;
+  color: #fff;
+  background-color: #222831;
+}
+.wrapper {
+  width: 100%;
+}
+h1 {
+  font-family: fantasy;
+  font-weight: 400;
+}
+.hero--container h2{
+  font-size: 80px;
+  font-family: sans-serif;
+  font-weight: 1000;
+}
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width:100%;
+}
+
+.hero--container img {
+  position: absolute;
+  right: 85px;
+  bottom: -80px;
+  z-index: 1;
+}
+
+.container {
+  width: 1400px;
+  margin: 0 auto;
+}
+
+header {
+  padding: 50px 0;
+}
+header .logo{
+  font-size: 29px;
+}
+header nav {
+  float: right;
+  width: 50%;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+header nav ul li {
+  display: inline-block;
+}
+header nav ul li a{
+  color: white;
+  border-radius: 4px;
+  transition: 0.1s ease;
+}
+
+header nav ul li::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 5px;
+  background: #007c83;
+  border-radius: 10px;
+  position: relative;
+  top: 10px;
+  left: -15px;
+}
+
+header nav ul li:not(.btn) a:hover {
+  border-bottom: 5px solid #00ADB5;
+}
+
+header nav ul li.btn a {
+  background: #00ADB5;
+  padding: 9px 17px;
+  border-radius: 8px;
+  transition: all 500ms ease;
+}
+
+header nav ul li.btn a:hover {
+  background: #007c83;
+}
+.hero--container {
+  width: 1100px;
+  margin: 50px auto;
+  padding-top: 50px;
+  position: relative;
+  height: 500px;
+}
+
+.design {
+  color: #00ADB5;
+}
+
+.info .btn {
+  background: #00ADB5;
+
+}
+.info .btns {
+  background: #393E46;
+}
+.info button {
+  padding: 10px 35px;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 18px;
+  border: 0;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  transition: 500ms ease;
+  margin: auto 10px;
+  z-index: 2;
+  position: relative;
+}
+.info button:hover {
+  cursor: pointer;
+  transform: scale(1.04);
+}
+
+.About h2 {
+  font-weight: 600;
+  font-size: 64px;
+  color: #c4c4c4;
+  transition: 500ms ease;
+}
+
+.About h2:hover {
+  color: white;
+}
+
+.About p {
+  font-size: 18px;
+  font-weight: normal;
+}
+
+main {
+  padding: 50px 0;
+  height: 1100px;
+}
+
+.About {
+  width: 1400px;
+  margin-top: 220px;
+  margin-left: 220px;
+  padding: 120px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+
+.About h2,
+.About span,
+.About p {
+  max-width: 410px;
+}
+
+.me {
+  color: #00ADB5;
+  position: relative;
+  z-index: 2;
+  transition: 500ms ease;
+}
+
+.me:hover {
+  color: #00f2ff;
+}
+
+.About p{
+  margin-top: 5px;
+  color: #b6b6b6;
+  transition: 500ms ease;
+  z-index: 3;
+}
+
+.About strong {
+  color: white;
+}
+
+.container--about img {
+  position: absolute;
+  z-index: 1;
+  bottom: -780px;
+  left: 400px;
+}
+
+.About p:hover {
+  color: white;
+}
